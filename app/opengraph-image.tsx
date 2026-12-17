@@ -164,7 +164,7 @@ export default async function Image() {
 
             <div style={{ display: "flex", marginTop: 18, padding: "0 14px" }}>
               <span style={{ width: 36 }}>●</span>
-              <span>Software engineer · Purdue CS (December 2026)</span>
+              <span>Software engineer · Purdue CS (May 2027)</span>
             </div>
 
             <div
